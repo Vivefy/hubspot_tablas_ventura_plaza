@@ -1,0 +1,1214 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Leads – General, Perfilados y Potenciales</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: white; font-family: 'Poppins', sans-serif; }
+    .slide { width: 1280px; margin: 40px auto; border: 1px solid #ccc; display: flex; flex-direction: column; }
+    .slide.centered .content { flex: 1; display: flex; align-items: center; justify-content: center; }
+    .title { height: 80px; padding: 20px 40px; font-size: 22px; font-weight: bold; color: #002b53; border-bottom: 1px solid #ccc; }
+    .content { flex: 1; display: flex; gap: 20px; padding: 20px 40px; }
+    .col { width: 50%; display: flex; flex-direction: column; gap: 20px; }
+    .tabla-wrapper { flex: 1; display: flex; flex-direction: column; justify-content: stretch; }
+    table { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12px; }
+    thead { height: 30px; }
+    tbody tr { height: calc((100% - 60px) / var(--row-count)); }
+    tr:last-child { height: 30px !important; }
+    th, td { padding: 6px 8px; border: none; vertical-align: middle; }
+    th { background-color: #002b53; color: white; font-weight: bold; border-bottom: 2px solid #f5f7fa; text-align: center; }
+    th:first-child { width: 70%; }
+    th:nth-child(2), th:nth-child(3) { width: 15%; }
+    td:first-child { background-color: #f4f6f8; text-align: left; }
+    td:nth-child(2), td:nth-child(3) { background-color: #ffffff; text-align: center; }
+    tr:last-child td { background-color: #dfe4ec; font-weight: bold; border-top: double 2px #f5f7fa; }
+  </style>
+</head>
+<body>
+
+<!-- ======= GENERAL ======= -->
+<div class="slide centered" style="height:800px;">
+  <div class="title">Leads Totales – Ciudad de contacto</div>
+  <div class="content">
+    <div class="col" style="width:100%;">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ciudad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cúcuta</td>
+      <td>132</td>
+      <td>73%</td>
+    </tr>
+    <tr>
+      <td>Bogotá</td>
+      <td>17</td>
+      <td>9%</td>
+    </tr>
+    <tr>
+      <td>Cucuta</td>
+      <td>4</td>
+      <td>2%</td>
+    </tr>
+    <tr>
+      <td>Medellín</td>
+      <td>4</td>
+      <td>2%</td>
+    </tr>
+    <tr>
+      <td>San José de Cùcuta</td>
+      <td>3</td>
+      <td>2%</td>
+    </tr>
+    <tr>
+      <td>San Cristóbal</td>
+      <td>2</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Villa Del Rosario</td>
+      <td>2</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Houston</td>
+      <td>2</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Bucaramanga</td>
+      <td>2</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Chinácota</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Cali</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Bogota</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Chía</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Palmira</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Ocaña</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Mitú</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Sabaneta</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Pamplona</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Santa Marta</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Venezuela</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Villa del Rosario</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Totales – Perfil Demográfico</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Género</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hombre</td>
+      <td>127</td>
+      <td>71%</td>
+    </tr>
+    <tr>
+      <td>Mujer</td>
+      <td>53</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Edad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. menos de 25 años</td>
+      <td>9</td>
+      <td>5%</td>
+    </tr>
+    <tr>
+      <td>b. de 25 a 30 años</td>
+      <td>43</td>
+      <td>24%</td>
+    </tr>
+    <tr>
+      <td>c. de 35 a 40 años</td>
+      <td>59</td>
+      <td>33%</td>
+    </tr>
+    <tr>
+      <td>d. de 40 a 50 años</td>
+      <td>42</td>
+      <td>23%</td>
+    </tr>
+    <tr>
+      <td>e. de 50 a 60 años</td>
+      <td>23</td>
+      <td>13%</td>
+    </tr>
+    <tr>
+      <td>f. más de 60 años</td>
+      <td>4</td>
+      <td>2%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Estado civil</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>casado - unión libre</td>
+      <td>94</td>
+      <td>52%</td>
+    </tr>
+    <tr>
+      <td>soltero</td>
+      <td>86</td>
+      <td>48%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>No de hijos</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 0</td>
+      <td>100</td>
+      <td>56%</td>
+    </tr>
+    <tr>
+      <td>b. 1</td>
+      <td>39</td>
+      <td>22%</td>
+    </tr>
+    <tr>
+      <td>c. 2</td>
+      <td>34</td>
+      <td>19%</td>
+    </tr>
+    <tr>
+      <td>d. 3</td>
+      <td>6</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>e. más de 3</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Totales – Datos Financieros</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 10;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Disponible mensual</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. menos de 3 millones</td>
+      <td>96</td>
+      <td>53%</td>
+    </tr>
+    <tr>
+      <td>b. de 3 a 5 millones</td>
+      <td>58</td>
+      <td>32%</td>
+    </tr>
+    <tr>
+      <td>c. de 5 a 7 millones</td>
+      <td>16</td>
+      <td>9%</td>
+    </tr>
+    <tr>
+      <td>d. de 7 a 8 millones</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>e. de 8 a 10 millones</td>
+      <td>2</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>f. más de 10 millones</td>
+      <td>7</td>
+      <td>4%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 5;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Cuota inicial</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 12 a 24 meses</td>
+      <td>27</td>
+      <td>15%</td>
+    </tr>
+    <tr>
+      <td>b. 24 a 36 meses</td>
+      <td>70</td>
+      <td>39%</td>
+    </tr>
+    <tr>
+      <td>c. más de 36 meses</td>
+      <td>83</td>
+      <td>46%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ahorros</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. no</td>
+      <td>39</td>
+      <td>22%</td>
+    </tr>
+    <tr>
+      <td>b. menos del 10% del valor total</td>
+      <td>54</td>
+      <td>30%</td>
+    </tr>
+    <tr>
+      <td>c. del 10% al 20%</td>
+      <td>44</td>
+      <td>24%</td>
+    </tr>
+    <tr>
+      <td>d. del 20% al 30%</td>
+      <td>27</td>
+      <td>15%</td>
+    </tr>
+    <tr>
+      <td>e. del 30% al 50%</td>
+      <td>9</td>
+      <td>5%</td>
+    </tr>
+    <tr>
+      <td>f. del 50% al 90%</td>
+      <td>7</td>
+      <td>4%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 5;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Actividad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>independiente</td>
+      <td>107</td>
+      <td>59%</td>
+    </tr>
+    <tr>
+      <td>empleado</td>
+      <td>63</td>
+      <td>35%</td>
+    </tr>
+    <tr>
+      <td>necesito vender para comprar</td>
+      <td>5</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>pensionado</td>
+      <td>5</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide centered" style="height:320px;">
+  <div class="title">Leads Totales – Descartados</div>
+  <div class="content">
+    <div class="col" style="width:100%;">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Motivo de descarte</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>No Contesta</td>
+      <td>82</td>
+      <td>46%</td>
+    </tr>
+    <tr>
+      <td>Sin intención de compra</td>
+      <td>17</td>
+      <td>9%</td>
+    </tr>
+    <tr>
+      <td>Bróker</td>
+      <td>7</td>
+      <td>4%</td>
+    </tr>
+    <tr>
+      <td>Recursos insuficientes</td>
+      <td>4</td>
+      <td>2%</td>
+    </tr>
+    <tr>
+      <td>Oferta no se ajusta</td>
+      <td>1</td>
+      <td>1%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>180</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======= PERFILADOS ======= -->
+<div class="slide centered" style="height:420px;">
+  <div class="title">Leads Perfilados – Ciudad de contacto</div>
+  <div class="content">
+    <div class="col" style="width:100%;">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ciudad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cúcuta</td>
+      <td>21</td>
+      <td>68%</td>
+    </tr>
+    <tr>
+      <td>Bogotá</td>
+      <td>3</td>
+      <td>10%</td>
+    </tr>
+    <tr>
+      <td>Medellín</td>
+      <td>2</td>
+      <td>6%</td>
+    </tr>
+    <tr>
+      <td>Cali</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Houston</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Ocaña</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>San José de Cùcuta</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Venezuela</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Perfilados – Perfil Demográfico</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Género</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hombre</td>
+      <td>21</td>
+      <td>68%</td>
+    </tr>
+    <tr>
+      <td>Mujer</td>
+      <td>10</td>
+      <td>32%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Edad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. menos de 25 años</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>b. de 25 a 30 años</td>
+      <td>8</td>
+      <td>26%</td>
+    </tr>
+    <tr>
+      <td>c. de 35 a 40 años</td>
+      <td>8</td>
+      <td>26%</td>
+    </tr>
+    <tr>
+      <td>d. de 40 a 50 años</td>
+      <td>12</td>
+      <td>39%</td>
+    </tr>
+    <tr>
+      <td>e. de 50 a 60 años</td>
+      <td>2</td>
+      <td>6%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Estado civil</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>soltero</td>
+      <td>16</td>
+      <td>52%</td>
+    </tr>
+    <tr>
+      <td>casado - unión libre</td>
+      <td>15</td>
+      <td>48%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 4;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>No de hijos</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 0</td>
+      <td>17</td>
+      <td>55%</td>
+    </tr>
+    <tr>
+      <td>b. 1</td>
+      <td>9</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>c. 2</td>
+      <td>5</td>
+      <td>16%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Perfilados – Datos Financieros</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Disponible mensual</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. menos de 3 millones</td>
+      <td>21</td>
+      <td>68%</td>
+    </tr>
+    <tr>
+      <td>b. de 3 a 5 millones</td>
+      <td>9</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>f. más de 10 millones</td>
+      <td>1</td>
+      <td>3%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 5;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Cuota inicial</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 12 a 24 meses</td>
+      <td>5</td>
+      <td>16%</td>
+    </tr>
+    <tr>
+      <td>b. 24 a 36 meses</td>
+      <td>12</td>
+      <td>39%</td>
+    </tr>
+    <tr>
+      <td>c. más de 36 meses</td>
+      <td>14</td>
+      <td>45%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 3;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ahorros</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. no</td>
+      <td>6</td>
+      <td>19%</td>
+    </tr>
+    <tr>
+      <td>b. menos del 10% del valor total</td>
+      <td>8</td>
+      <td>26%</td>
+    </tr>
+    <tr>
+      <td>c. del 10% al 20%</td>
+      <td>11</td>
+      <td>35%</td>
+    </tr>
+    <tr>
+      <td>d. del 20% al 30%</td>
+      <td>4</td>
+      <td>13%</td>
+    </tr>
+    <tr>
+      <td>e. del 30% al 50%</td>
+      <td>2</td>
+      <td>6%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 4;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Actividad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>independiente</td>
+      <td>22</td>
+      <td>71%</td>
+    </tr>
+    <tr>
+      <td>empleado</td>
+      <td>9</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide centered" style="height:320px;">
+  <div class="title">Leads Perfilados – Descartados</div>
+  <div class="content">
+    <div class="col" style="width:100%;">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Motivo de descarte</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sin intención de compra</td>
+      <td>13</td>
+      <td>42%</td>
+    </tr>
+    <tr>
+      <td>Recursos insuficientes</td>
+      <td>4</td>
+      <td>13%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>31</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======= POTENCIALES ======= -->
+<div class="slide centered" style="height:320px;">
+  <div class="title">Leads Potenciales – Ciudad de contacto</div>
+  <div class="content">
+    <div class="col" style="width:100%;">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ciudad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cúcuta</td>
+      <td>9</td>
+      <td>64%</td>
+    </tr>
+    <tr>
+      <td>Bogotá</td>
+      <td>2</td>
+      <td>14%</td>
+    </tr>
+    <tr>
+      <td>Medellín</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>San José de Cùcuta</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>Venezuela</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Potenciales – Perfil Demográfico</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Género</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hombre</td>
+      <td>11</td>
+      <td>79%</td>
+    </tr>
+    <tr>
+      <td>Mujer</td>
+      <td>3</td>
+      <td>21%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Edad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>b. de 25 a 30 años</td>
+      <td>2</td>
+      <td>14%</td>
+    </tr>
+    <tr>
+      <td>c. de 35 a 40 años</td>
+      <td>5</td>
+      <td>36%</td>
+    </tr>
+    <tr>
+      <td>d. de 40 a 50 años</td>
+      <td>6</td>
+      <td>43%</td>
+    </tr>
+    <tr>
+      <td>e. de 50 a 60 años</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 2;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Estado civil</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>soltero</td>
+      <td>10</td>
+      <td>71%</td>
+    </tr>
+    <tr>
+      <td>casado - unión libre</td>
+      <td>4</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 4;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>No de hijos</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 0</td>
+      <td>8</td>
+      <td>57%</td>
+    </tr>
+    <tr>
+      <td>b. 1</td>
+      <td>4</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>c. 2</td>
+      <td>2</td>
+      <td>14%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide" style="height:720px;">
+  <div class="title">Leads Potenciales – Datos Financieros</div>
+  <div class="content">
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 6;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Disponible mensual</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. menos de 3 millones</td>
+      <td>7</td>
+      <td>50%</td>
+    </tr>
+    <tr>
+      <td>b. de 3 a 5 millones</td>
+      <td>7</td>
+      <td>50%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 5;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Cuota inicial</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. 12 a 24 meses</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>b. 24 a 36 meses</td>
+      <td>7</td>
+      <td>50%</td>
+    </tr>
+    <tr>
+      <td>c. más de 36 meses</td>
+      <td>6</td>
+      <td>43%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="col">
+      <div class="tabla-wrapper" style="--row-count: 3;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ahorros</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>a. no</td>
+      <td>3</td>
+      <td>21%</td>
+    </tr>
+    <tr>
+      <td>b. menos del 10% del valor total</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>c. del 10% al 20%</td>
+      <td>7</td>
+      <td>50%</td>
+    </tr>
+    <tr>
+      <td>d. del 20% al 30%</td>
+      <td>2</td>
+      <td>14%</td>
+    </tr>
+    <tr>
+      <td>e. del 30% al 50%</td>
+      <td>1</td>
+      <td>7%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+      <div class="tabla-wrapper" style="--row-count: 4;"><table border="1" class="dataframe tabla">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Actividad</th>
+      <th>Leads</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>independiente</td>
+      <td>10</td>
+      <td>71%</td>
+    </tr>
+    <tr>
+      <td>empleado</td>
+      <td>4</td>
+      <td>29%</td>
+    </tr>
+    <tr>
+      <td>Leads Totales</td>
+      <td>14</td>
+      <td>100%</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
